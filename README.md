@@ -6,3 +6,7 @@
 dP""""Yb 88     88      YbodP  88  Yb     88     888888  YbodP  88     88ood8 888888 
 </pre>
 </p>
+
+Engineer building across ML, optimisation and tooling.
+
+Everything I've made: https://www.himanshumittal.com/projects
